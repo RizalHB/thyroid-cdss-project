@@ -1,0 +1,47 @@
+# =========================
+# Python
+# =========================
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# =========================
+# Django
+# =========================
+
+*.log
+db.sqlite3
+*.sqlite3
+*.db
+
+# =========================
+# Environment variables
+# =========================
+
+.env
+.env.*
+
+# =========================
+# React / Node
+# =========================
+
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+# =========================
+# Operating system
+# =========================
+
+.DS_Store
+Thumbs.db
